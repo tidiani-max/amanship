@@ -1,7 +1,7 @@
 <div align="center">
   <h1>🛵 Amanship</h1>
   <p>
-    <strong>AI-Powered Quick-Commerce & Grocery Delivery Platform</strong>
+    <strong> An AI-Powered Quick-Commerce & Grocery Delivery Platform</strong>
   </p>
   <p>
     End-to-end rapid grocery & daily-essentials delivery ecosystem featuring an <strong>AI Shopping Assistant (<em>Belanja</em>)</strong>, <strong>Computer-Vision Product Expiry Prediction</strong>, <strong>Real-Time Driver & Picker Logistics</strong>, and <strong>Xendit / QRIS Payments</strong>.
