@@ -72,18 +72,62 @@
              │     PostgreSQL      │               │  External Services  │
              │   (Drizzle ORM)     │               │  Xendit • GrabMaps  │
              └─────────────────────┘               └─────────────────────┘
-📂 Project Structureamanship/
+
+```
+
+---
+
+## 📂 Project Structure
+
+```text
+amanship/
 ├── client/        # Expo / React Native mobile & web screens and components
 ├── server/        # Node.js / Express REST API, webhooks, AI & scheduled jobs
 ├── shared/        # Shared TypeScript types, validation schemas, and utilities
 ├── migrations/    # PostgreSQL database migrations (Drizzle ORM)
 ├── scripts/       # Utility and build scripts
 └── assets/        # Static media and app assets
-🚀 Getting StartedPrerequisitesNode.js (v18+)PostgreSQL (local or hosted instance)Expo CLI (for running the mobile client)InstallationClone the repositoryBashgit clone [https://github.com/tidiani-max/amanship.git](https://github.com/tidiani-max/amanship.git)
-cd amanship
-Install dependenciesBashnpm install
-Configure environment variablesCreate a .env file in the root directory with your database and API keys (never commit secrets):Code snippetDATABASE_URL=postgresql://user:password@localhost:5432/amanship
-JWT_SECRET=your_jwt_secret
-XENDIT_SECRET_KEY=your_xendit_key
-Run database migrationsBashnpx drizzle-kit push
-Start the backend & clientCheck package.json for your exact scripts, typically:Bashnpm run dev
+```
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- **Node.js** (v18+)
+- **PostgreSQL** (local or hosted instance)
+- **Expo CLI** (for running the mobile client)
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/tidiani-max/amanship.git
+   cd amanship
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Configure environment variables**
+
+   Create a `.env` file in the root directory with your database and API keys (never commit secrets):
+   ```env
+   DATABASE_URL=postgresql://user:password@localhost:5432/amanship
+   JWT_SECRET=your_jwt_secret
+   XENDIT_SECRET_KEY=your_xendit_key
+   ```
+
+4. **Run database migrations**
+   ```bash
+   npx drizzle-kit push
+   ```
+
+5. **Start the backend & client**
+
+   Check `package.json` for your exact scripts, typically:
+   ```bash
+   npm run dev
+   ```
