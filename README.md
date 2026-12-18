@@ -24,7 +24,7 @@
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 ### 🛒 Customer Experience
 - 🤖 **AI Shopping Assistant (*Belanja* Chatbot)** — Conversational grocery assistant that helps users discover items, build carts, and get product recommendations (`GroceryChatBot`).
@@ -91,7 +91,7 @@ amanship/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - **Node.js** (v18+)
